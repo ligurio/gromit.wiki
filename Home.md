@@ -13,3 +13,7 @@
 ### EBNFs
 
 - [WIQL](https://msdn.microsoft.com/en-us/library/bb130306(v=vs.120).aspx#Query%20Syntax%20(EBNF))
+
+### Similar Tools
+
+- https://github.com/renatahodovan/grammarinator
